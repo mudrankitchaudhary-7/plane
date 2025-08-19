@@ -35,5 +35,3 @@ export const logger = pinoHttp({
     },
   },
 });
-
-export const manualLogger: typeof logger.logger = logger.logger;
