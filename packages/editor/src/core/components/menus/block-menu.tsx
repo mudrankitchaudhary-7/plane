@@ -4,9 +4,11 @@ import { useCallback, useEffect, useRef } from "react";
 import tippy, { Instance } from "tippy.js";
 // constants
 import { CORE_EXTENSIONS } from "@/constants/extension";
+import { IEditorProps } from "@/types";
 
 type Props = {
   editor: Editor;
+  flaggedExtensions?: IEditorProps["flaggedExtensions"];
 };
 
 export const BlockMenu = (props: Props) => {
